@@ -122,7 +122,7 @@
     {
       "name": "libehub-iwork-beta",
       "displayName": "リベハブ iWork（β版）",
-      "description": "Keynote・Numbers・Pages の MCP サーバー（Apple Creator Studio）に接続し、Claude から iWork の書類を作成・編集できるようにするプラグイン。mcp-remote 経由で接続するため Node.js が必要",
+      "description": "Keynote・Numbers・Pages の MCP サーバー（Apple Creator Studio）に接続し、Claude から iWork の書類を作成・編集できるようにするプラグイン。同梱の中継プログラム（iwork-mcp-bridge）で接続するため Node.js が必要",
       "author": {
         "name": "LibeHub"
       },
@@ -145,28 +145,31 @@
       ],
       "mcpServers": {
         "keynote": {
-          "command": "npx",
+          "command": "node",
           "args": [
-            "-y",
-            "mcp-remote",
-            "http://127.0.0.1:8866/mcp"
-          ]
+            "${CLAUDE_PLUGIN_ROOT}/iwork-mcp/bridge/bridge.mjs"
+          ],
+          "env": {
+            "IWORK_APP": "keynote"
+          }
         },
         "numbers": {
-          "command": "npx",
+          "command": "node",
           "args": [
-            "-y",
-            "mcp-remote",
-            "http://127.0.0.1:8865/mcp"
-          ]
+            "${CLAUDE_PLUGIN_ROOT}/iwork-mcp/bridge/bridge.mjs"
+          ],
+          "env": {
+            "IWORK_APP": "numbers"
+          }
         },
         "pages": {
-          "command": "npx",
+          "command": "node",
           "args": [
-            "-y",
-            "mcp-remote",
-            "http://127.0.0.1:8867/mcp"
-          ]
+            "${CLAUDE_PLUGIN_ROOT}/iwork-mcp/bridge/bridge.mjs"
+          ],
+          "env": {
+            "IWORK_APP": "pages"
+          }
         }
       }
     }
