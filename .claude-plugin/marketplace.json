@@ -1,0 +1,123 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "libehub-skills-beta",
+  "description": "【β版・テスト用】リベハブ（Libe Hub）が公開する Claude スキル集のマーケットプレイス",
+  "version": "1.0.0",
+  "owner": {
+    "name": "T. Kameda",
+    "email": "kame@toiee.jp",
+    "url": "https://github.com/toiee-kameda/libehub-skills-beta/"
+  },
+  "plugins": [
+    {
+      "name": "libehub-ai-fluency-beta",
+      "displayName": "リベハブ AI習熟スキル（β版）",
+      "description": "AIフルーエンシー（Anthropic 4D Framework）を高めるためのスキル集。自己評価チェック・会話コーチング・活用ヒント提案・プロンプト改善を提供",
+      "author": {
+        "name": "LibeHub"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/toiee-kameda/libehub-skills-beta",
+      "repository": "https://github.com/toiee-kameda/libehub-skills-beta",
+      "category": "education",
+      "keywords": [
+        "ai-fluency",
+        "self-assessment",
+        "coaching",
+        "claude-tips",
+        "prompting"
+      ],
+      "source": "./skills",
+      "strict": false,
+      "skills": [
+        "./ai-fluency-check",
+        "./coach-me",
+        "./hint-me",
+        "./ump"
+      ]
+    },
+    {
+      "name": "libehub-work-tools-beta",
+      "displayName": "リベハブ 仕事ツール（β版）",
+      "description": "日々の仕事を支援するスキル集。壁打ち、日本語文章の校正、コンテキストドキュメント作成インタビュー、セールスレターの素材ヒアリング、やさしい図解説明を提供",
+      "author": {
+        "name": "LibeHub"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/toiee-kameda/libehub-skills-beta",
+      "repository": "https://github.com/toiee-kameda/libehub-skills-beta",
+      "category": "productivity",
+      "keywords": [
+        "japanese",
+        "writing",
+        "proofreading",
+        "interview",
+        "coaching",
+        "copywriting"
+      ],
+      "source": "./skills",
+      "strict": false,
+      "skills": [
+        "./jp-check",
+        "./context-builder",
+        "./copywriting-grill",
+        "./kabeuchi",
+        "./eli5"
+      ]
+    },
+    {
+      "name": "libehub-substack-tools-beta",
+      "displayName": "リベハブ Substackツール（β版）",
+      "description": "Substackの記事作成を支援するスキル集。Markdownからの下書き投稿と、編集画面での修正の一括反映を提供",
+      "author": {
+        "name": "LibeHub"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/toiee-kameda/libehub-skills-beta",
+      "repository": "https://github.com/toiee-kameda/libehub-skills-beta",
+      "category": "publishing",
+      "keywords": [
+        "substack",
+        "newsletter",
+        "markdown",
+        "editing"
+      ],
+      "source": "./skills",
+      "strict": false,
+      "skills": [
+        "./substack-post",
+        "./substack-quick-fix"
+      ]
+    },
+    {
+      "name": "libehub-web-tools-beta",
+      "displayName": "リベハブ Webツール（β版）",
+      "description": "ワンページ完結の Web ページ（LP・サービス紹介・ポートフォリオ・イベント告知など）を 1 枚の HTML で作成・編集するスキル集。",
+      "author": {
+        "name": "LibeHub"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/toiee-kameda/libehub-skills-beta",
+      "repository": "https://github.com/toiee-kameda/libehub-skills-beta",
+      "category": "productivity",
+      "keywords": [
+        "web",
+        "html",
+        "landing-page",
+        "tailwind",
+        "design"
+      ],
+      "source": "./skills",
+      "strict": false,
+      "skills": [
+        "./one-page-site-builder"
+      ],
+      "mcpServers": {
+        "unsplash": {
+          "type": "http",
+          "url": "https://mcp.unsplash.com/mcp"
+        }
+      }
+    }
+  ]
+}
