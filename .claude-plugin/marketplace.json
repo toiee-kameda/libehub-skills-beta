@@ -118,6 +118,57 @@
           "url": "https://mcp.unsplash.com/mcp"
         }
       }
+    },
+    {
+      "name": "libehub-iwork-beta",
+      "displayName": "リベハブ iWork（β版）",
+      "description": "Keynote・Numbers・Pages の MCP サーバー（Apple Creator Studio）に接続し、Claude から iWork の書類を作成・編集できるようにするプラグイン。mcp-remote 経由で接続するため Node.js が必要",
+      "author": {
+        "name": "LibeHub"
+      },
+      "license": "MIT",
+      "homepage": "https://github.com/toiee-kameda/libehub-skills-beta",
+      "repository": "https://github.com/toiee-kameda/libehub-skills-beta",
+      "category": "productivity",
+      "keywords": [
+        "iwork",
+        "keynote",
+        "numbers",
+        "pages",
+        "mac",
+        "mcp"
+      ],
+      "source": "./skills",
+      "strict": false,
+      "skills": [
+        "./iwork-mcp"
+      ],
+      "mcpServers": {
+        "keynote": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "http://127.0.0.1:8866/mcp"
+          ]
+        },
+        "numbers": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "http://127.0.0.1:8865/mcp"
+          ]
+        },
+        "pages": {
+          "command": "npx",
+          "args": [
+            "-y",
+            "mcp-remote",
+            "http://127.0.0.1:8867/mcp"
+          ]
+        }
+      }
     }
   ]
 }
