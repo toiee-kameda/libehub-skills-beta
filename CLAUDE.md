@@ -19,7 +19,12 @@ Claude Code 用ではなく、Claude チャット（Desktop App / claude.ai / Co
 ```bash
 claude plugin validate .      # marketplace.json とスキルを検証
 bash scripts/promote.sh       # 本番リポジトリ（../libehub-skills）へ反映。コミットはしない
+bash scripts/sync-iwork-bridge.sh   # ../iwork-mcp-bridge の中継プログラムを skills/iwork-mcp/bridge/ に取り込む
 ```
+
+## iWork プラグイン
+
+`libehub-iwork-beta` は、同梱の中継プログラム `skills/iwork-mcp/bridge/bridge.mjs`（iwork-mcp-bridge）を `node` で起動して Keynote・Numbers・Pages に接続する。`bridge/` の中は直接編集せず、`../iwork-mcp-bridge/src/` を直してから `sync-iwork-bridge.sh` で取り込む。
 
 ## ディレクトリ構成
 
@@ -27,4 +32,5 @@ bash scripts/promote.sh       # 本番リポジトリ（../libehub-skills）へ�
 .claude-plugin/marketplace.json   # β版のマーケットプレイス定義
 skills/<name>/SKILL.md            # スキルのソース（本番と同じ構成）
 scripts/promote.sh                # 本番への反映スクリプト
+scripts/sync-iwork-bridge.sh      # iWork 中継プログラムの取り込みスクリプト
 ```

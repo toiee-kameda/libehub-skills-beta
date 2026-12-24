@@ -1,0 +1,20 @@
+{
+  "keynote": {
+    "name": "Keynote",
+    "bundleId": "com.apple.Keynote",
+    "url": "http://127.0.0.1:8866/mcp",
+    "document": "presentation"
+  },
+  "numbers": {
+    "name": "Numbers",
+    "bundleId": "com.apple.Numbers",
+    "url": "http://127.0.0.1:8865/mcp",
+    "document": "spreadsheet"
+  },
+  "pages": {
+    "name": "Pages",
+    "bundleId": "com.apple.Pages",
+    "url": "http://127.0.0.1:8867/mcp",
+    "document": "document"
+  }
+}
