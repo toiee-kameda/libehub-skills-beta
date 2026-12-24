@@ -68,7 +68,7 @@
     {
       "name": "libehub-substack-tools-beta",
       "displayName": "リベハブ Substackツール（β版）",
-      "description": "Substackの記事作成を支援するスキル集。Markdownからの下書き投稿と、編集画面での修正の一括反映を提供",
+      "description": "Substackの記事作成を支援するスキル集。編集画面での誤字脱字などの修正の一括反映を提供",
       "author": {
         "name": "LibeHub"
       },
@@ -79,13 +79,11 @@
       "keywords": [
         "substack",
         "newsletter",
-        "markdown",
         "editing"
       ],
       "source": "./skills",
       "strict": false,
       "skills": [
-        "./substack-post",
         "./substack-quick-fix"
       ]
     },
